@@ -22,8 +22,8 @@ To ensure alignment with standard hospitality KPIs, the dashboard visualizes:
 ---
 
 ##  Tech Stack & Tools Used
-* **Data Storage/Processing:** [Specify your tool, e.g., SQL Server / Python / Excel]
-* **BI & Visualization:** [Specify your tool, e.g., Power BI / Tableau]
+* **Data Storage/Processing:**SQL Server , Python , Excel
+* **BI & Visualization:**  Power BI
 * **Documentation:** GitHub Wiki
 
 ---
