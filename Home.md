@@ -4,7 +4,7 @@ This repository contains the source data, development files, and final dashboard
 
 ---
 
-## 📊 Project Overview & Objective
+## Project Overview & Objective
 In the hospitality industry, maximizing profitability relies heavily on understanding booking behaviors and optimizing inventory. This dashboard provides stakeholders with an intuitive, dynamic view of performance across key areas:
 * **Revenue Generation:** Tracking total sales, room revenue, and ancillary streams.
 * **Booking Efficiency:** Monitoring occupancy rates and distribution channel performance.
@@ -12,7 +12,7 @@ In the hospitality industry, maximizing profitability relies heavily on understa
 
 ---
 
-## 📈 Key Metrics Tracked
+##  Key Metrics Tracked
 To ensure alignment with standard hospitality KPIs, the dashboard visualizes:
 * **ADR (Average Daily Rate):** Measures the average income earned per occupied room per day.
 * **RevPAR (Revenue Per Available Room):** Evaluates financial performance by combining inventory (rooms) and pricing.
@@ -21,14 +21,14 @@ To ensure alignment with standard hospitality KPIs, the dashboard visualizes:
 
 ---
 
-## 🛠️ Tech Stack & Tools Used
+##  Tech Stack & Tools Used
 * **Data Storage/Processing:** [Specify your tool, e.g., SQL Server / Python / Excel]
 * **BI & Visualization:** [Specify your tool, e.g., Power BI / Tableau]
 * **Documentation:** GitHub Wiki
 
 ---
 
-## 📂 Navigation Guide
+##  Navigation Guide
 Use the sidebar on the right (or the links below) to explore more technical details about this project:
 * **[Data Dictionary](_new):** Understand the dataset schema and fields used.
 * **[Insights & Discoveries](_new):** A breakdown of the key findings from the data.
